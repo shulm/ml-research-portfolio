@@ -10,7 +10,7 @@
 
 ## Overview
 
-This repository consolidates reusable, tested reference implementations and research summaries from my postdoctoral and independent machine learning work (2023–2026) at the **Scientific Machine Learning Lab, Department of Statistics, University of Haifa**, bridging statistical theory, mechanistic physical modeling, multimodal representation learning, and uncertainty-aware decision making.
+This repository consolidates reusable, tested reference implementations and research summaries from my postdoctoral ML research at the **Scientific Machine Learning Lab, Department of Statistics, University of Haifa** (2023–2026) and my **2026 sole-authored methodological studies** (implemented with AI-assisted coding workflows and human-verified statistical controls), bridging physical modeling, probabilistic forecasting, uncertainty quantification, and rigorous evaluation auditing.
 
 ### Core Research Pillars & Selected Results
 
